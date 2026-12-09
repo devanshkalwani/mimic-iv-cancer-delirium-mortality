@@ -1,6 +1,6 @@
 # 28-day mortality prediction in ICU patients with cancer and delirium (MIMIC-IV v3.1)
 
-Code and aggregate results for the article *(title and DOI added on publication)*.
+Code and aggregate results for the article *Predicting 28-day mortality in ICU patients with cancer and delirium: an interpretable machine learning model with temporal and multicentre external validation* (DOI added on publication).
 The analysis follows TRIPOD+AI (Collins et al., BMJ 2024;385:e078378).
 
 ## What is in this repository
@@ -9,7 +9,8 @@ The analysis follows TRIPOD+AI (Collins et al., BMJ 2024;385:e078378).
 | `notebooks/` | The five analysis notebooks (NB5 = external validation), in run order (outputs removed) |
 | `src/` | Helper modules imported by the notebooks (`v2_*.py`) |
 | `results/` | Aggregate result tables: paper tables (`tables/`), NB3 test/CV summaries (`nb3/`), verification reports (`verification/`) |
-| `figures/` | All paper figures (300-dpi PNG + vector PDF) |
+| `figures/` | Result figures produced by the notebooks (300-dpi PNG + vector PDF); see the figure map below |
+| `paper_figures/` | Editable draw.io sources and PDFs of the three diagrams in the article (Figs. 1-3) |
 
 Pipeline: **NB1** cohort (cancer + delirium, first ICU stay, alive and in ICU at 24 h; 2,777 patients) ->
 **NB2** first-24-h features incl. the TPIFE temporal framework (391 candidates) ->
@@ -53,3 +54,23 @@ harmonisation amendment logged -> predictions locked -> outcome opened once -> e
 (`results/nb5/verification/`, 71 checks passed). Aggregate results are in `results/nb5/`, figures in `figures/nb5/`.
 No eICU data are included; eICU-CRD v2.0 requires your own credentialed PhysioNet access
 (https://doi.org/10.13026/C2WM1R). Place the files in `data/eicu.nosync/eicu-collaborative-research-database-2.0/`.
+
+## Figure map (repository file -> article)
+| Repository file | Article |
+|---|---|
+| `paper_figures/Fig1_study_flow` (`figures/fig1_flow_diagram` = same counts) | Fig. 1 |
+| `paper_figures/Fig2_workflow` | Fig. 2 |
+| `paper_figures/Fig3_TPIFE` (synthetic illustrative trace, no patient data) | Fig. 3 |
+| `figures/fig2_roc_pr` | Fig. 4 |
+| `figures/fig3_calibration` | Fig. 5 |
+| `figures/fig7_risk_tiers_uncertainty` | Fig. 6 |
+| `figures/fig5_shap` | Fig. 7 |
+| `figures/nb5/fig_eicu_external_validation` | Fig. 8 |
+| `figures/fig4_decision_curve` | Supplementary Fig. S1 |
+| `figures/fig6_dependence_pdp` | Supplementary Fig. S2 |
+| `figures/figS2_shap_temporal` | Supplementary Fig. S3 |
+| `figures/fig8_subgroups_forest` | Supplementary Fig. S4 |
+| `figures/figS3_gcs_paradox` | Supplementary Fig. S5 |
+| `figures/nb5/figS_eicu_decision_curve_recalibration` | Supplementary Fig. S6 |
+
+The `.drawio` files open in draw.io (https://app.diagrams.net or the desktop app).

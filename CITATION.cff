@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the accompanying article (citation will be added on publication)."
-title: "Interpretable machine learning model predicting 28-day mortality in ICU patients with cancer and delirium validated over time and across hospitals"
+title: "Predicting 28-day mortality in ICU patients with cancer and delirium: an interpretable machine learning model with temporal and multicentre external validation"
 authors:
   - family-names: Kalwani
     given-names: Devansh
